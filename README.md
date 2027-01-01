@@ -74,8 +74,8 @@ Software Engineering student at **Instituto Infnet** (Brazil), focused on buildi
 ### Recently Updated
 
 <!-- RECENT_REPOS:START -->
+- **[chessforge](https://github.com/Phoenix7290/chessforge)** (`TypeScript` · updated 2027-01-01)
 - **[lol-ai-coach](https://github.com/Phoenix7290/lol-ai-coach)** (`Python` · updated 2026-12-30)
 - **[Infnet-Library](https://github.com/Phoenix7290/Infnet-Library)** (`HTML` · updated 2026-12-24) — Todas as questões do primeiro semestre de 2024 em EDS no Instituto INFNET.
 - **[Caua_Guilherme_Gustavo_Marcos](https://github.com/Phoenix7290/Caua_Guilherme_Gustavo_Marcos)** (`Jupyter Notebook` · updated 2026-12-15) — FastAPI-EDA
-- **[github-auditor](https://github.com/Phoenix7290/github-auditor)** (`Python` · updated 2026-10-19)
 <!-- RECENT_REPOS:END -->
